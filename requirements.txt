@@ -1,0 +1,7 @@
+ google-genai
+ python-dotenv
+ anthropic
+ sentence-transformers
+ scikit-learn
+ streamlit
+ 
